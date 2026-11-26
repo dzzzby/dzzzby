@@ -1,16 +1,17 @@
-## Hi there 👋
+# Boyi Zhu
 
-<!--
-**dzzzby/dzzzby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a student at the University of Science and Technology of China working on 3D reconstruction.
 
-Here are some ideas to get you started:
+## Research projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [STAC++](https://dzzzby.github.io/STACpp/)
+
+STAC++ compresses the spatial cache used in streaming 3D reconstruction. The project page shows how the cache and reconstruction evolve as new frames arrive.
+
+[Project page](https://dzzzby.github.io/STACpp/) · [Paper (arXiv)](https://arxiv.org/abs/2611.28793) · [Repository](https://github.com/dzzzby/STACpp)
+
+### [CORGI](https://dzzzby.github.io/CORGI/)
+
+CORGI reconstructs a 3D dog from a single photograph. The project page illustrates the method and shows reconstructions across dog breeds.
+
+[Project page](https://dzzzby.github.io/CORGI/) · [Repository](https://github.com/dzzzby/CORGI)
